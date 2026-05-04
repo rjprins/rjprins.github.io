@@ -1,6 +1,9 @@
+---
+description: Rutger Prins — software engineer, maintainer of FastAPI-Restly.
+---
 
-- 2025-11-27 — [The Case of Multiple Repos](the-case-of-multiple-repos.md)  
-  Why your connected systems should live in a single repository.
-- 2025-10-31 — [Working on FastAPI-Restly](fastapi-restly.md)  
-  A REST framework for FastAPI that gives you CRUD with minimal code.
+I'm Rutger Prins, a software engineer working on backend systems in Python.
 
+I maintain **[FastAPI-Restly](https://rjprins.github.io/fastapi-restly/)** — a REST framework for FastAPI with class-based views, auto-generated CRUD, SQLAlchemy 2.0, and Pydantic v2. Source on [GitHub](https://github.com/rjprins/fastapi-restly).
+
+Find me at [github.com/rjprins](https://github.com/rjprins).

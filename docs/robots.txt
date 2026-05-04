@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rjprins.github.io/sitemap.xml
+Sitemap: https://rjprins.github.io/fastapi-restly/sitemap.xml

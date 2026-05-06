@@ -1,5 +1,8 @@
 site_name: Rutger Prins
 
+nav:
+  - About: index.md
+
 theme:
   name: null
   custom_dir: theme

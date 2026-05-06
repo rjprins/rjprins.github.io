@@ -1,6 +1,6 @@
 # rjprins.github.io
 
-My personal blog on Python and software development: https://rjprins.github.io
+My short personal about page: https://rjprins.github.io
 
 ## Build
 

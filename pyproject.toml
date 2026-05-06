@@ -1,13 +1,9 @@
 [project]
-name = "blog"
+name = "rjprins-github-io"
 version = "0.1.0"
-description = "Add your description here"
+description = "Personal about page"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
-    "mkdocs-blog",
-    "mkdocs-material>=9.6.22",
+    "mkdocs>=1.6.1",
 ]
-
-[tool.uv.sources]
-mkdocs-blog = { git = "https://github.com/andyoakley/mkdocs-blog" }

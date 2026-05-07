@@ -1,4 +1,5 @@
 site_name: Rutger Prins
+site_url: https://rjprins.github.io/
 
 nav:
   - About: index.md

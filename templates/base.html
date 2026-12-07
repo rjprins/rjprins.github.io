@@ -2,11 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>{{ page.title or config.site_name }}</title>
+  <title>{% block title %}{{ site.title }}{% endblock %}</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% if page.meta.description %}
-  <meta name="description" content="{{ page.meta.description }}">
-  {% endif %}
+  {% block meta %}{% endblock %}
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="/feed.xml">
   <style>
     :root { --w: 42rem; }
     body { margin: 2rem auto; padding: 0 1rem; max-width: var(--w); line-height: 1.6; }
@@ -14,13 +13,18 @@
     nav a { margin-right: .75rem; text-decoration: underline; }
     h1, h2, h3 { line-height: 1.2; }
     pre, code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    pre { overflow-x: auto; }
     img, video { max-width: 100%; height: auto; }
     hr { border: 0; border-top: 1px solid #ccc; }
+    time { color: #666; }
+    .posts { list-style: none; padding: 0; }
+    .posts li { margin: .4rem 0; }
+    .posts time { display: inline-block; min-width: 6.5rem; }
   </style>
 </head>
 <body>
   <header>
-    <h1><a href="{{ base_url }}">{{ config.site_name }}</a></h1>
+    <h1><a href="/">{{ site.title }}</a></h1>
   </header>
 
   <main>

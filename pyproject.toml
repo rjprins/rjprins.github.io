@@ -1,9 +1,11 @@
 [project]
 name = "rjprins-github-io"
 version = "0.1.0"
-description = "Personal about page"
+description = "Personal site and blog"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
-    "mkdocs>=1.6.1",
+    "jinja2>=3.1",
+    "markdown>=3.7",
+    "pyyaml>=6.0",
 ]

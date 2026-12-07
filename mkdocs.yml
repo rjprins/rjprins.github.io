@@ -1,9 +1,0 @@
-site_name: Rutger Prins
-site_url: https://rjprins.github.io/
-
-nav:
-  - About: index.md
-
-theme:
-  name: null
-  custom_dir: theme

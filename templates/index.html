@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block meta %}{% if description %}<meta name="description" content="{{ description }}">{% endif %}{% endblock %}
+{% block content %}
+  {{ about | safe }}
+  {% if posts %}
+  <h2>Writing</h2>
+  <ul class="posts">
+    {% for post in posts %}
+    <li><time datetime="{{ post.date }}">{{ post.date }}</time> <a href="{{ post.url }}">{{ post.title }}</a></li>
+    {% endfor %}
+  </ul>
+  <p><a href="/feed.xml">RSS feed</a></p>
+  {% endif %}
+{% endblock %}

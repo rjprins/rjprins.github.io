@@ -241,9 +241,22 @@ def publish_note(note: Path) -> Path:
         body = LEADING_H1.sub("", body, count=1)
     title = title or note.stem
 
+    try:
+        source = str(note.relative_to(VAULT))
+    except ValueError:
+        source = str(note)
+
     slug = meta.get("slug") or slugify(title)
     dest = POSTS / f"{slug}.md"
     previous = split_frontmatter(dest.read_text())[0] if dest.exists() else {}
+    # A post from the same note under an old slug (the title changed): take its
+    # date and remove it, so the post moves instead of being duplicated.
+    for old in POSTS.glob("*.md"):
+        old_meta = split_frontmatter(old.read_text())[0]
+        if old != dest and old_meta.get("source") == source:
+            previous = previous or old_meta
+            old.unlink()
+            print(f"Renamed {old.name} -> {dest.name}")
     date = meta.get("date") or previous.get("date") or dt.date.today()
 
     body = WIKI_EMBED.sub(lambda m: f"![{m.group(2) or ''}]({copy_media(m.group(1).strip(), note)})", body)
@@ -252,10 +265,7 @@ def publish_note(note: Path) -> Path:
     out = {"title": title, "date": to_date(date)}
     if meta.get("description"):
         out["description"] = meta["description"]
-    try:
-        out["source"] = str(note.relative_to(VAULT))
-    except ValueError:
-        out["source"] = str(note)
+    out["source"] = source
 
     POSTS.mkdir(parents=True, exist_ok=True)
     dest.write_text(join_frontmatter(out, body))

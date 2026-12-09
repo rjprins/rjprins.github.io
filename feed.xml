@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Rutger Prins</title>
+  <link href="https://rjprins.github.io/"/>
+  <link rel="self" href="https://rjprins.github.io/feed.xml"/>
+  <id>https://rjprins.github.io/</id>
+  <updated>2026-12-09T00:00:00Z</updated>
+  <author><name>Rutger Prins</name></author>
+  <entry>
+    <title>The idea of "Personal Software"</title>
+    <link href="https://rjprins.github.io/posts/the-idea-of-personal-software/"/>
+    <id>https://rjprins.github.io/posts/the-idea-of-personal-software/</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;I&amp;rsquo;m not sure if I came up with the term myself or that I read it somewhere, either way it is an obvious name for something that is now ridiculously easy with AI.&lt;/p&gt;
+&lt;p&gt;I have two personal software project now, one deprecated: &lt;a href="https://github.com/rjprins/agmux"&gt;agmux&lt;/a&gt; and &lt;a href="https://github.com/rjprins/agtk"&gt;agtk&lt;/a&gt;.
+You could also name it one project, with agtk as the second  incarnation.&lt;/p&gt;
+&lt;p&gt;I got started with Claude Code in terminals, and as you wait, you start another one. You find yourself switching between terminals often. You want to know if an agent is done or has questions. You might have 10 sessions going on if you have ADD like me, where every new idea popping up in your mind is a potential session.&lt;/p&gt;
+&lt;p&gt;Thi is where Agent Development Environments (ADE), agent managers, or whatever you want to name it come up. I&amp;rsquo;ve used Cursor for a while, and also tried VSCode with agent chat plugins. Tried Emacs - agent integrations. Tried TUIs like agent-manager.&lt;/p&gt;
+&lt;p&gt;But there wasn&amp;rsquo;t anything I really liked, so I started agmux in January. A browser-based interface for agent TUIs kept in tmux. Browser based because I wanted to control them from my phone.&lt;/p&gt;
+&lt;p&gt;There is nothing magic about it. I just asked &amp;ldquo;build an agent manager that holds sessions in tmux and has a web UI&amp;rdquo;. I did go through some architectural decisions and design steps, but from there on it was asking for tweaks and features. I didn&amp;rsquo;t review a single line of code. But I was using it daily so I could clearly tell what worked and what didn&amp;rsquo;t.&lt;/p&gt;
+&lt;p&gt;If you are dogfooding such a system daily, all day long, you can develop an almost endless list of features and improvements to add.&lt;/p&gt;
+&lt;p&gt;So a big part of the design of agmux and agtk is being able to develop it, while working with it. Any update could be applied quickly, without losing work or having to stop coding sessions.&lt;/p&gt;
+&lt;p&gt;But the amount that is possible just keeps astounding me.&lt;/p&gt;
+&lt;p&gt;Browser-based terminals are a bad idea. I just kept running in to rendering issues.
+And mobile support wasn&amp;rsquo;t actually that important to me (I only really used it during holidays 🙈) So I switched to native GTK-based interface.&lt;/p&gt;
+&lt;p&gt;And Rust while we are at it. Because why not?&lt;/p&gt;
+&lt;p&gt;Before starting on agtk, I did look at existing software. I learned about Orca. Which sort of looked like what I wanted. Although it was a bit too strict about worktrees for my taste. Worktrees come second in my flow, for Orca it came first.&lt;/p&gt;
+&lt;p&gt;That was enough reason for me to create my own project. And I&amp;rsquo;m happy I did it, because, oh my god, and can make it do whatever I want.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Poller for Azure Devops to start reviews on new PRs automatically&lt;/li&gt;
+&lt;li&gt;Personal Assistant integration, with todo list, agenda and pinned session in the side bar&lt;/li&gt;
+&lt;li&gt;Focus mode&lt;/li&gt;
+&lt;li&gt;Select-and-comment-to-agent in the file viewer for very quick feedback loops&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;These are the fancy features, but list goes on and on. This thing is tuned 100% to my liking. And so far, I haven&amp;rsquo;t ran into &lt;em&gt;any&lt;/em&gt; blockers. Basically everything I ask is possible. In Rust. Immediately.&lt;/p&gt;
+&lt;p&gt;I cannot recommend this enough. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>You better not read this</title>
+    <link href="https://rjprins.github.io/posts/you-better-not-read-this/"/>
+    <id>https://rjprins.github.io/posts/you-better-not-read-this/</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;This must be the fifth or sixth time I&amp;rsquo;ve started a blog.
+I&amp;rsquo;ve never gotten further than one or two posts. That were deleted again within a month out of pure cringe. I&amp;rsquo;m not going to make predictions on how it wil go this time. Historic data is against me here.&lt;/p&gt;
+&lt;p&gt;Why blog? I feel like I have some interesting things to say, but there must be something more than that, because usually individual blogs remain in utter darkness until the end of their hosting provider.&lt;/p&gt;
+&lt;p&gt;I really need to get things out. Maybe it is even better if people don&amp;rsquo;t read, I&amp;rsquo;ll feel freer.
+In many conversations, I can take a bit of a back step. I&amp;rsquo;m not the type that talks a lot, my filter finds too many things not important to say. That or I&amp;rsquo;m just shy, or just introverted.
+It doesn&amp;rsquo;t really matter. The point is there is stuff I really need to get off my chest.&lt;/p&gt;
+&lt;p&gt;The types of subject I&amp;rsquo;d love to write about (again no guarantees given that any of this will appear here):&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Reality and metaphysics&lt;/li&gt;
+&lt;li&gt;AI, on several areas: The future near and far, philosophical, and just plain practical.&lt;/li&gt;
+&lt;li&gt;Parenting&lt;/li&gt;
+&lt;li&gt;Psychology&lt;/li&gt;
+&lt;li&gt;Programming, if that is still a thing&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Clearly, I have no aspiration of become a professional blogger, because then I should stick to one subject that people would want to follow me on or something like that.&lt;/p&gt;
+&lt;p&gt;Which brings me clearly back to the why: I just need to put these thoughts out there.
+And I want to improve my writing. And who knows, we&amp;rsquo;ll get more focused and professional later.&lt;/p&gt;
+&lt;p&gt;For now, let&amp;rsquo;s go with the pretty ambitious intent of writing (sort of) daily.
+And publishing it.&lt;/p&gt;
+&lt;p&gt;Oh yeah, one more thing: Pure manual, human writing. Never AI. Not even edited by.&lt;/p&gt;</content>
+  </entry>
+</feed>

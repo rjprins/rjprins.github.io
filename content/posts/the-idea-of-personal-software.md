@@ -6,7 +6,7 @@ source: Blog/personal-software.md
 
 I'm not sure if I came up with the term myself or that I read it somewhere, either way it is an obvious name for something that is now ridiculously easy with AI.
 
-I have two personal software project now, one deprecated: agmux and agtk (insert github links here).
+I have two personal software project now, one deprecated: [agmux](https://github.com/rjprins/agmux) and [agtk](https://github.com/rjprins/agtk).
 You could also name it one project, with agtk as the second  incarnation.
 
 I got started with Claude Code in terminals, and as you wait, you start another one. You find yourself switching between terminals often. You want to know if an agent is done or has questions. You might have 10 sessions going on if you have ADD like me, where every new idea popping up in your mind is a potential session.
@@ -24,7 +24,7 @@ So a big part of the design of agmux and agtk is being able to develop it, while
 But the amount that is possible just keeps astounding me.
 
 Browser-based terminals are a bad idea. I just kept running in to rendering issues.
-And mobile support wasn't actually that important to me (I only really used it during holidays :see_no_evil:) So I switched to native GTK-based interface.
+And mobile support wasn't actually that important to me (I only really used it during holidays 🙈) So I switched to native GTK-based interface.
 
 And Rust while we are at it. Because why not?
 
